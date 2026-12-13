@@ -18,6 +18,8 @@ brew install --cask anclav --no-quarantine
 brew install anclav
 ```
 
+macOS 15+ (Apple Silicon) today · Linux x86_64 & arm64 (.deb, .rpm, AUR, AppImage via KVM) coming next.
+
 ### 3 built-in presets on one core
 
 - **AI Agent** ([anclav-dev/anclav](https://github.com/anclav-dev/anclav), [anclav.sh](https://anclav.sh)): Isolated Debian 13 microVMs for 15 editors and AI managers with `0 B` host keys on disk, BLAKE3 sync review, and fail-closed exits.
