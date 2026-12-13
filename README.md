@@ -25,10 +25,10 @@
 
 Everything lives in one unified repository: **[anclav-dev/anclav](https://github.com/anclav-dev/anclav)**.
 
-| Path | Contents | License |
+| Distribution | Included | License |
 | :--- | :--- | :--- |
-| `crates/` | Minimal Rust microVM engine and `anclav` CLI (~0.5 s cold boot, 16 KiB live RAM reclaim, fail-closed networking, vsock SSH, BLAKE3 sync). | `AGPL-3.0` + Commercial |
-| `apps/desktop` + `web/` | Native desktop application, redacted TLS request journal, and 3 optional per-profile modules. | `AGPL-3.0` + Commercial |
+| **anclav CLI** | Terminal and scripts: minimal Rust microVM engine and `anclav` CLI (~0.5 s cold boot, 16 KiB live RAM reclaim, fail-closed networking, vsock SSH, BLAKE3 sync). | `AGPL-3.0` + Commercial |
+| **anclav Desktop** | Native macOS app + CLI: full GUI, redacted passive TLS request journal, and 3 optional per-profile modules. | `AGPL-3.0` + Commercial |
 
 ### Install (macOS 15+, Apple Silicon)
 
