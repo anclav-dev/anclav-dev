@@ -16,8 +16,8 @@
 <p align="center">
   <a href="https://github.com/anclav-dev/anclav">
     <picture>
-      <source srcset="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-workspace.webp" type="image/webp">
-      <img src="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-workspace.png" alt="anclav isolated Debian 13 workspace" width="900" />
+      <source srcset="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-profile.webp" type="image/webp">
+      <img src="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-profile.png" alt="anclav Profile Control Hub showing WireGuard DE fail-closed exit, synced projects, Host build, and connected modules" width="900" />
     </picture>
   </a>
 </p>
