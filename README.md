@@ -1,27 +1,32 @@
+<h1 align="center">
+  <a href="https://anclav.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/logo-dark.svg"><img src="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/logo-light.svg" alt="anclav" width="48" valign="middle" /></picture></a>&nbsp; anclav
+</h1>
+
 <p align="center">
-  <a href="https://anclav.sh"><img src=".github/banner.png" alt="anclav" width="100%" /></a>
+  <strong>Private Linux microVMs for AI agents, isolated browsing, and clean disposable workspaces on Mac.</strong>
 </p>
 
 <p align="center">
-  <strong>Private Linux microVMs for AI coding agents on Apple Silicon macOS.</strong><br />
-  Fail-closed networking, RAM-only API keys, and 3 built-in presets on one Rust microVM core.
+  <a href="https://github.com/anclav-dev/anclav"><ins>Main Repository</ins></a> &nbsp;·&nbsp;
+  <a href="https://anclav.sh/download/"><ins>Download</ins></a> &nbsp;·&nbsp;
+  <a href="https://anclav.sh/privacy/"><ins>Private Browser</ins></a> &nbsp;·&nbsp;
+  <a href="https://docs.anclav.sh/"><ins>Docs →</ins></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/anclav-dev/anclav">Repository</a> · <a href="https://anclav.sh">Website</a> · <a href="https://anclav.sh/privacy/">Private Browser</a> · <a href="https://docs.anclav.sh">Docs</a> · <a href="https://github.com/anclav-dev/anclav/releases">Releases</a>
+  <a href="https://github.com/anclav-dev/anclav">
+    <picture>
+      <source srcset="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-workspace.webp" type="image/webp">
+      <img src="https://raw.githubusercontent.com/anclav-dev/anclav/main/.github/assets/hero-workspace.png" alt="anclav isolated Debian 13 workspace" width="900" />
+    </picture>
+  </a>
 </p>
 
-```bash
-# Desktop app + CLI (macOS Apple Silicon)
-brew install --cask anclav --no-quarantine
-# CLI + microVM engine only
-brew install anclav
-```
+- **~0.5 s Debian 13 microVMs** on Apple Silicon (`Hypervisor.framework`, ~79 MiB APFS CoW deltas, live 16 KiB RAM reclaim)
+- **Fail-closed networking per profile** (`smoltcp` userspace stack: WireGuard, SOCKS5, HTTP, Tor chains, or offline; 0 B host fallback)
+- **15 editor & AI manager integrations** over local `virtio-vsock` (`Cursor`, `Zed`, `VS Code`, `Windsurf`, `Antigravity`, `Claude Desktop`, `Codex`, `OpenCode`, `T3 Code`, `Orca`, `herdr`, `cmux`, `Superset`)
+- **Zero telemetry · Zero root · AGPL-3.0-only** ([Commercial licensing](https://anclav.sh/pricing/))
 
-macOS 15+ (Apple Silicon) today · Linux x86_64 & arm64 (.deb, .rpm, AUR, AppImage via KVM) coming next.
+macOS 15+ (Apple Silicon) today · Linux x86_64 & arm64 (`.deb`, `.rpm`, `AUR`, `AppImage` via KVM) coming next.
 
-### 3 built-in presets on one core
-
-- **AI Agent** ([anclav-dev/anclav](https://github.com/anclav-dev/anclav), [anclav.sh](https://anclav.sh)): Isolated Debian 13 microVMs for 15 editors and AI managers with `0 B` host keys on disk, BLAKE3 sync review, and fail-closed exits.
-- **Private Browser** ([anclav.sh/privacy/](https://anclav.sh/privacy/)): Open-source Camoufox inside its own microVM with `MIDR_EL1` device identity, per-profile WireGuard/SOCKS5/HTTP/Tor exits, and Local Vault + TOTP.
-- **Clean Linux** ([anclav.sh/privacy/](https://anclav.sh/privacy/)): Minimal `~0.5 s` Debian 13 microVM offline by default (`--exit none`) with zero browser and zero AI tools.
+→ Start at **[anclav-dev/anclav](https://github.com/anclav-dev/anclav)**.
